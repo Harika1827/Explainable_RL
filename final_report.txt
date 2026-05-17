@@ -1,0 +1,23 @@
+==================================================
+FINAL AI REPORT
+==================================================
+
+PERFORMANCE SUMMARY
+Average Reward: 209.80
+Max Reward: 290.0
+
+CONFIDENCE ANALYSIS
+Average Confidence: 0.54
+Max Confidence: 1.00
+
+DECISION INSIGHTS
+- Agent selects actions with highest Q-values
+- High confidence = stable policy
+- Failures due to environment randomness
+
+FEATURE IMPORTANCE
+- Pole Angle is most critical
+- Velocity helps in correction
+
+CONCLUSION
+DQN agent successfully learned balancing.
